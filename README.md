@@ -1,6 +1,11 @@
 # Controle Preditivo de Drones sob Interferência Atmosférica
 
-Este repositório reúne a simulação em **MATLAB** de um **controle preditivo não linear (NMPC)** aplicado a um quadrirrotor, com perturbações que representam interferência atmosférica (vento). O trabalho é resultado de uma **Iniciação Científica na Universidade Federal de São João del-Rei (UFSJ)**, com bolsa **PIBIC**.
+Este repositório reúne a simulação em **MATLAB** de um **controle preditivo não linear (NMPC)** aplicado a um quadrirrotor, com perturbações que representam interferência atmosférica (vento).
+
+O trabalho é resultado do projeto de Iniciação Científica *"Estudo de Controlador Preditivo baseado em Modelos para controle de trajetória de um quadrotor para aplicações de inspeção em plataformas de petróleo na presença de perturbações atmosféricas"*, desenvolvido na **Universidade Federal de São João del-Rei (UFSJ)** de outubro de 2023 a setembro de 2024, com bolsa **PIBIC/FAPEMIG**.
+
+- **Bolsista:** Diego Gomes Machado
+- **Orientador:** Prof. Eduardo Bento Pereira
 
 O drone precisa seguir uma trajetória circular de 3 m de raio a 1 m de altura. O desempenho do controlador é medido pela **integral do erro quadrático (ISE)** e por um **envelope de tolerância** de ±0,75 m em torno da referência.
 
